@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hyper 小窗管理器</string>
+    <string name="app_subtitle">HyperOS 小窗增强</string>
+    <string name="xposed_description">让贴边小窗保持前台运行，避免应用被冻结、画面停止刷新（HyperOS 4 / Android 17）</string>
+
+    <string name="section_status">状态</string>
+    <string name="section_freeform">小窗行为</string>
+    <string name="section_advanced">高级</string>
+
+    <string name="switch_foreground_pin">贴边小窗保持前台运行</string>
+    <string name="desc_foreground_pin">阻止 MIUI / HyperOS 把贴边小窗转入后台，避免应用被冻结、画面停止刷新。</string>
+    <string name="switch_whitelist_mode">仅对白名单应用生效</string>
+    <string name="action_pick_apps">选择白名单应用</string>
+
+    <string name="action_restart_scope">重启作用域（需要 Root）</string>
+    <string name="action_copy_diag">复制诊断命令</string>
+
+    <string name="title_pick_apps">白名单</string>
+    <string name="hint_search">搜索应用</string>
+
+    <string name="status_device">设备</string>
+    <string name="status_system">系统</string>
+    <string name="status_hyperos">HyperOS 版本码</string>
+    <string name="status_scope">作用域</string>
+    <string name="status_scope_value">系统框架</string>
+    <string name="status_unknown">未知</string>
+
+    <string name="toast_copied">诊断命令已复制</string>
+    <string name="toast_reboot">已发送重启指令</string>
+    <string name="toast_reboot_failed">重启失败：%1$s</string>
+    <string name="dialog_restart_title">重启作用域</string>
+    <string name="dialog_restart_message">将结束 zygote 进程，系统框架会带着新配置重启，期间黑屏约 10~30 秒。</string>
+    <string name="dialog_confirm">确定</string>
+    <string name="dialog_cancel">取消</string>
+</resources>

@@ -1,0 +1,33 @@
+# 构建产物
+*.apk
+*.aab
+**/build/
+.gradle/
+source/local.properties
+
+# 签名材料：绝不入库
+source/keystore/
+source/keystore.properties
+*.jks
+*.keystore
+
+# 设备诊断产物（含本机型号、系统 jar、日志等）
+hf-diag-*/
+diagnostics/
+
+# 辅助工具的编译产物
+tools/**/out/
+tools/**/dex/
+tools/**/dex2/
+tools/**/dex3/
+tools/**/dex4/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# 推送脚本的结果文件
+.github-push-result.txt

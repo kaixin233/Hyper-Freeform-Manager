@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hyper Freeform Manager</string>
+    <string name="app_subtitle">HyperOS freeform enhancements</string>
+    <string name="xposed_description">Keeps docked freeform windows in the foreground so the app is not frozen and keeps rendering (HyperOS 4 / Android 17)</string>
+
+    <string name="section_status">Status</string>
+    <string name="section_freeform">Freeform behaviour</string>
+    <string name="section_advanced">Advanced</string>
+
+    <string name="switch_foreground_pin">Keep docked freeform windows in the foreground</string>
+    <string name="desc_foreground_pin">Stops MIUI / HyperOS from pushing a docked small window into the background, where the app gets frozen and stops rendering.</string>
+    <string name="switch_whitelist_mode">Apply only to allowlisted apps</string>
+    <string name="action_pick_apps">Choose allowlisted apps</string>
+
+    <string name="action_restart_scope">Restart scopes (root)</string>
+    <string name="action_copy_diag">Copy diagnostic command</string>
+
+    <string name="title_pick_apps">Allowlist</string>
+    <string name="hint_search">Search apps</string>
+
+    <string name="status_device">Device</string>
+    <string name="status_system">System</string>
+    <string name="status_hyperos">HyperOS code</string>
+    <string name="status_scope">Scopes</string>
+    <string name="status_scope_value">System framework</string>
+    <string name="status_unknown">unknown</string>
+
+    <string name="toast_copied">Diagnostic command copied</string>
+    <string name="toast_reboot">Restart command sent</string>
+    <string name="toast_reboot_failed">Restart failed: %1$s</string>
+    <string name="dialog_restart_title">Restart scopes</string>
+    <string name="dialog_restart_message">This kills zygote so the system framework restarts with the new settings. The screen will go black for about 10-30 seconds.</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+</resources>
